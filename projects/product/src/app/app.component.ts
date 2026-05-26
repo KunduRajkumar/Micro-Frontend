@@ -22,6 +22,7 @@ export class AppComponent {
 
   count1 = <Input>0;
   count2 = <Output>0;
+  count3 = signal(0);
   showUpdate = signal(false);
   demoCount = signal(0);
   dynamicComputed = computed(() => {
