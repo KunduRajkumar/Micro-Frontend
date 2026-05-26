@@ -17934,3 +17934,4 @@ Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 13.544499999999971m
 [NX v22.6.5 Daemon Server] - 2026-05-26T11:59:36.141Z - Handled json message GET_CONTEXT_FILE_DATA. Handling time: 0. Response time: 1.
 [NX v22.6.5 Daemon Client] - 2026-05-26T11:59:36.141Z - [Messenger] Received message, length: 6526
 [NX v22.6.5 Daemon Server] - 2026-05-26T11:59:36.142Z - Closed a connection. Number of open connections: 0
+[NX v22.6.5 Daemon Server] - 2026-05-26T11:59:37.780Z - [WATCHER]: Processing file changes in outputs
