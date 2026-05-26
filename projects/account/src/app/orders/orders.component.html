@@ -1,0 +1,118 @@
+<div class="orders-page">
+  <!-- Order Placed Success Message -->
+  <div class="order-success-modal" *ngIf="orderPlaced()">
+    <div class="success-content">
+      <div class="success-icon">
+        <i class="bi bi-check-circle"></i>
+      </div>
+      <h2>Order Placed Successfully!</h2>
+      <p class="order-num">Order #{{ orderNumber() }}</p>
+      <p class="order-message">Thank you for your purchase. Your order has been confirmed.</p>
+      <button class="continue-btn" (click)="continueShopping()">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Main Orders Content -->
+  <div class="module-container orders-container" [class.hidden]="orderPlaced()">
+    <div class="module-header-section">
+      <div class="header-top">
+        <h1>Orders Management</h1>
+        <span class="badge-active">Active</span>
+      </div>
+      <p class="header-subtitle">Review and confirm your selected items</p>
+    </div>
+
+    <!-- Empty Cart Message -->
+    <div class="empty-cart" *ngIf="cartItems().length === 0">
+      <div class="empty-icon">
+        <i class="bi bi-cart-x"></i>
+      </div>
+      <h3>Your Cart is Empty</h3>
+      <p>No items selected yet. Start shopping to add products to your cart.</p>
+      <a href="javascript:void(0)" class="shop-btn">Go to Shop</a>
+    </div>
+
+    <!-- Orders Table -->
+    <div class="orders-section" *ngIf="cartItems().length > 0">
+      <div class="orders-header">
+        <h2>Order Items</h2>
+        <span class="item-count">{{ cartItems().length }} item(s)</span>
+      </div>
+
+      <div class="orders-table-wrapper">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Product Name</th>
+              <th>Description</th>
+              <th class="text-right">Unit Price</th>
+              <th class="text-center">Quantity</th>
+              <th class="text-right">Total</th>
+              <th class="text-center">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="order-row" *ngFor="let item of cartItems()">
+              <td class="product-name">{{ item.name }}</td>
+              <td class="product-desc">{{ item.description }}</td>
+              <td class="price text-right">&#8377;{{ item.price.toFixed(2) }}</td>
+              <td class="quantity text-center">
+                <div class="quantity-control">
+                  <button class="qty-btn" (click)="updateQuantity(item.id, item.quantity - 1)">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    [(ngModel)]="item.quantity"
+                    (change)="updateQuantity(item.id, item.quantity)"
+                    min="1"
+                  >
+                  <button class="qty-btn" (click)="updateQuantity(item.id, item.quantity + 1)">+</button>
+                </div>
+              </td>
+              <td class="total text-right">&#8377;{{ (item.price * item.quantity).toFixed(2) }}</td>
+              <td class="action text-center">
+                <button class="delete-btn" (click)="removeItem(item.id)" title="Remove item">
+                  <i class="bi bi-trash"></i>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary">
+        <div class="summary-box">
+          <div class="summary-row">
+            <span class="label">Subtotal:</span>
+            <span class="value">&#8377;{{ cartTotal().toFixed(2) }}</span>
+          </div>
+          <div class="summary-row">
+            <span class="label">Shipping:</span>
+            <span class="value">FREE</span>
+          </div>
+          <div class="summary-row">
+            <span class="label">Tax:</span>
+            <span class="value">&#8377;{{ (cartTotal() * 0.1).toFixed(2) }}</span>
+          </div>
+          <div class="summary-row total-row">
+            <span class="label">Total Amount:</span>
+            <span class="value total">&#8377;{{ (cartTotal() * 1.1).toFixed(2) }}</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+          <button class="clear-btn" (click)="clearCart()">
+            <i class="bi bi-trash3"></i>
+            Clear Cart
+          </button>
+          <button class="place-order-btn" (click)="placeOrder()">
+            <i class="bi bi-check-circle"></i>
+            Place Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

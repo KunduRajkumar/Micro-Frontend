@@ -1,0 +1,34 @@
+{
+  "plugins": [],
+  "npxInstallPackage": "nx@latest",
+  "projectNameAndRootFormat": "as-provided",
+  "useInferencePlugins": false,
+  "analytics": false,
+  "workspaceLayout": {
+    "appsDir": "projects",
+    "libsDir": "projects"
+  },
+  "targetDefaults": {
+    "build": {
+      "cache": true,
+      "dependsOn": ["^build"]
+    }
+  },
+  "generators": {
+    "@nx/react": {
+      "application": {
+        "babel": true,
+        "style": "scss",
+        "linter": "none",
+        "bundler": "webpack"
+      },
+      "component": {
+        "style": "scss"
+      },
+      "library": {
+        "style": "scss",
+        "linter": "none"
+      }
+    }
+  }
+}

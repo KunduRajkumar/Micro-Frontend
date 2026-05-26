@@ -1,0 +1,52 @@
+assets by status 1.48 KiB [cached] 2 assets
+runtime modules 4.07 KiB 7 modules
+container entry 42 bytes [built] [code generated]
+
+WARNING in configuration
+The 'mode' option has not been set, webpack will fallback to 'production' for this value.
+Set 'mode' option to 'development' or 'production' to enable defaults for each environment.
+You can also set it to 'none' to disable any default behavior. Learn more: https://webpack.js.org/configuration/mode/
+
+ERROR in container entry ./Component[0]
+Module not found: Error: Can't resolve './src/app/app.tsx' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+resolve './src/app/app.tsx' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+  using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: .)
+    Field 'browser' doesn't contain a valid alias configuration
+    using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: ./src/app/app.tsx)
+      no extension
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src\app\app.tsx doesn't exist
+      .js
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src\app\app.tsx.js doesn't exist
+      .json
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src\app\app.tsx.json doesn't exist
+      .wasm
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src\app\app.tsx.wasm doesn't exist
+      as directory
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src\app\app.tsx doesn't exist
+
+ERROR in main
+Module not found: Error: Can't resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+  using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: .)
+    Field 'browser' doesn't contain a valid alias configuration
+    using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: ./src)
+      no extension
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+      .js
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.js doesn't exist
+      .json
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.json doesn't exist
+      .wasm
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.wasm doesn't exist
+      as directory
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+
+webpack 5.105.0 compiled with 2 errors and 1 warning in 240 ms

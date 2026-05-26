@@ -1,0 +1,372 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.6.5",
+  "pathMappings": {
+    "shared-ui": [
+      "./dist/shared-ui"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".editorconfig",
+        "hash": "8037249353422744134"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "10175894702052279752"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "9178166768258999807"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "17406702432687230417"
+      },
+      {
+        "file": ".vscode/tasks.json",
+        "hash": "10093397977228577162"
+      },
+      {
+        "file": "FINAL_IMPLEMENTATION_SUMMARY.md",
+        "hash": "9629362797083474091"
+      },
+      {
+        "file": "FINAL_SUMMARY.md",
+        "hash": "2559939835159722315"
+      },
+      {
+        "file": "README.md",
+        "hash": "6332636483662790320"
+      },
+      {
+        "file": "README_DOCUMENTATION.md",
+        "hash": "16501449245280195763"
+      },
+      {
+        "file": "RUN_COMMANDS.md",
+        "hash": "14401055175070121492"
+      },
+      {
+        "file": "angular.json",
+        "hash": "6364442119559409938"
+      },
+      {
+        "file": "nx.json",
+        "hash": "16103407961619055883"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "5081029903493052051"
+      },
+      {
+        "file": "package.json",
+        "hash": "919462566818124643"
+      },
+      {
+        "file": "product_output.log",
+        "hash": "5903454052226165551"
+      },
+      {
+        "file": "project-output.log",
+        "hash": "4310073265087046446"
+      },
+      {
+        "file": "projects/account/public/favicon.ico",
+        "hash": "3988961587069885523"
+      },
+      {
+        "file": "projects/account/src/app/app.component.html",
+        "hash": "3136334832070743551"
+      },
+      {
+        "file": "projects/account/src/app/app.component.scss",
+        "hash": "13167694485589476977"
+      },
+      {
+        "file": "projects/account/src/app/app.component.ts",
+        "hash": "11064272241660049516"
+      },
+      {
+        "file": "projects/account/src/app/app.config.ts",
+        "hash": "16561019206697382666"
+      },
+      {
+        "file": "projects/account/src/app/app.routes.ts",
+        "hash": "809736233805555256"
+      },
+      {
+        "file": "projects/account/src/app/orders/orders.component.html",
+        "hash": "9345012602148910206"
+      },
+      {
+        "file": "projects/account/src/app/orders/orders.component.scss",
+        "hash": "10951836787553425974"
+      },
+      {
+        "file": "projects/account/src/app/orders/orders.component.ts",
+        "hash": "11477958660127934172"
+      },
+      {
+        "file": "projects/account/src/bootstrap.ts",
+        "hash": "4169901790405087765"
+      },
+      {
+        "file": "projects/account/src/index.html",
+        "hash": "5308384597769780596"
+      },
+      {
+        "file": "projects/account/src/main.ts",
+        "hash": "10706595732093178788"
+      },
+      {
+        "file": "projects/account/src/styles.scss",
+        "hash": "2917954890128038984"
+      },
+      {
+        "file": "projects/account/tsconfig.app.json",
+        "hash": "12951356241369725707"
+      },
+      {
+        "file": "projects/account/tsconfig.spec.json",
+        "hash": "4744609796072172399"
+      },
+      {
+        "file": "projects/account/webpack.config.js",
+        "hash": "6285009700339243394"
+      },
+      {
+        "file": "projects/account/webpack.prod.config.js",
+        "hash": "15953509134499926520"
+      },
+      {
+        "file": "projects/product/public/favicon.ico",
+        "hash": "3988961587069885523"
+      },
+      {
+        "file": "projects/product/src/app/app.component.html",
+        "hash": "7221304652901346612"
+      },
+      {
+        "file": "projects/product/src/app/app.component.scss",
+        "hash": "2810465949105180218"
+      },
+      {
+        "file": "projects/product/src/app/app.component.ts",
+        "hash": "3806535334803744528"
+      },
+      {
+        "file": "projects/product/src/app/app.config.ts",
+        "hash": "16561019206697382666"
+      },
+      {
+        "file": "projects/product/src/app/app.routes.ts",
+        "hash": "809736233805555256"
+      },
+      {
+        "file": "projects/product/src/app/product-list/product-list.component.html",
+        "hash": "8534236774240169357"
+      },
+      {
+        "file": "projects/product/src/app/product-list/product-list.component.scss",
+        "hash": "4654513391556031092"
+      },
+      {
+        "file": "projects/product/src/app/product-list/product-list.component.ts",
+        "hash": "9089361127222155054"
+      },
+      {
+        "file": "projects/product/src/bootstrap.ts",
+        "hash": "4169901790405087765"
+      },
+      {
+        "file": "projects/product/src/index.html",
+        "hash": "11393123068250424666"
+      },
+      {
+        "file": "projects/product/src/main.ts",
+        "hash": "10706595732093178788"
+      },
+      {
+        "file": "projects/product/src/styles.scss",
+        "hash": "2917954890128038984"
+      },
+      {
+        "file": "projects/product/tsconfig.app.json",
+        "hash": "12951356241369725707"
+      },
+      {
+        "file": "projects/product/tsconfig.spec.json",
+        "hash": "4744609796072172399"
+      },
+      {
+        "file": "projects/product/webpack.config.js",
+        "hash": "10956100335780560656"
+      },
+      {
+        "file": "projects/product/webpack.prod.config.js",
+        "hash": "15953509134499926520"
+      },
+      {
+        "file": "projects/shared-ui/README.md",
+        "hash": "7374208358116067827"
+      },
+      {
+        "file": "projects/shared-ui/ng-package.json",
+        "hash": "6605832445107408345"
+      },
+      {
+        "file": "projects/shared-ui/package.json",
+        "hash": "3466591496921387645"
+      },
+      {
+        "file": "projects/shared-ui/src/lib/shared-ui.component.spec.ts",
+        "hash": "4645276764694420772"
+      },
+      {
+        "file": "projects/shared-ui/src/lib/shared-ui.component.ts",
+        "hash": "13859935518532628434"
+      },
+      {
+        "file": "projects/shared-ui/src/lib/shared-ui.service.spec.ts",
+        "hash": "10542504854645766040"
+      },
+      {
+        "file": "projects/shared-ui/src/lib/shared-ui.service.ts",
+        "hash": "14481775654192002576"
+      },
+      {
+        "file": "projects/shared-ui/src/public-api.ts",
+        "hash": "7393620145450663094"
+      },
+      {
+        "file": "projects/shared-ui/tsconfig.lib.json",
+        "hash": "17516992882267196596"
+      },
+      {
+        "file": "projects/shared-ui/tsconfig.lib.prod.json",
+        "hash": "12327461898229557312"
+      },
+      {
+        "file": "projects/shared-ui/tsconfig.spec.json",
+        "hash": "13478705019667973498"
+      },
+      {
+        "file": "projects/shell/public/favicon.ico",
+        "hash": "3988961587069885523"
+      },
+      {
+        "file": "projects/shell/src/app/app.component.html",
+        "hash": "419196042383571658"
+      },
+      {
+        "file": "projects/shell/src/app/app.component.scss",
+        "hash": "308166042556926791"
+      },
+      {
+        "file": "projects/shell/src/app/app.component.ts",
+        "hash": "7875113038551823673"
+      },
+      {
+        "file": "projects/shell/src/app/app.config.ts",
+        "hash": "16561019206697382666"
+      },
+      {
+        "file": "projects/shell/src/app/app.routes.ts",
+        "hash": "15845600956260753570"
+      },
+      {
+        "file": "projects/shell/src/app/home-new.component.scss",
+        "hash": "3851155426409437400"
+      },
+      {
+        "file": "projects/shell/src/app/home.component.scss",
+        "hash": "6894659552637835594"
+      },
+      {
+        "file": "projects/shell/src/app/home.component.ts",
+        "hash": "11356223265966068407"
+      },
+      {
+        "file": "projects/shell/src/bootstrap.ts",
+        "hash": "4169901790405087765"
+      },
+      {
+        "file": "projects/shell/src/index.html",
+        "hash": "17697294471331018232"
+      },
+      {
+        "file": "projects/shell/src/main.ts",
+        "hash": "10706595732093178788"
+      },
+      {
+        "file": "projects/shell/src/styles.scss",
+        "hash": "2917954890128038984"
+      },
+      {
+        "file": "projects/shell/tsconfig.app.json",
+        "hash": "12951356241369725707"
+      },
+      {
+        "file": "projects/shell/tsconfig.spec.json",
+        "hash": "4744609796072172399"
+      },
+      {
+        "file": "projects/shell/webpack.config.js",
+        "hash": "6775996363356518698"
+      },
+      {
+        "file": "projects/shell/webpack.prod.config.js",
+        "hash": "15953509134499926520"
+      },
+      {
+        "file": "run-all-projects.bat",
+        "hash": "1409649780024926910"
+      },
+      {
+        "file": "run-all.ps1",
+        "hash": "3253403488749289916"
+      },
+      {
+        "file": "run-shell-billing.ps1",
+        "hash": "15349728737650859760"
+      },
+      {
+        "file": "shell.log",
+        "hash": "6205162419039675096"
+      },
+      {
+        "file": "start-all-concurrent.ps1",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "start-all-projects.ps1",
+        "hash": "9523656220573829887"
+      },
+      {
+        "file": "start-all.bat",
+        "hash": "6976564633969553978"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "9000038715280290060"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "5034644234853304819"
+      }
+    ],
+    "projectFileMap": {}
+  },
+  "externalNodesHash": "5046666930971729585"
+}

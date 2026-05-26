@@ -1,0 +1,50 @@
+<i> [webpack-dev-server] Project is running at:
+
+[7m[1m[36m NX [39m[22m[27m [1mWeb Development Server is listening at http://localhost:4204/[22m
+
+<i> [webpack-dev-server] Loopback: [36mhttp://localhost:4204/[39m, [36mhttp://[::1]:4204/[39m
+<i> [webpack-dev-server] 404s will fallback to '[36m/index.html[39m'
+assets by status 56.3 KiB [cached] 1 asset
+runtime modules 27.9 KiB 12 modules
+orphan modules 33.4 KiB [orphan] 4 modules
+cacheable modules 109 KiB
+  modules by path ./node_modules/webpack-dev-server/client/ 84.8 KiB
+    ./node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=localh...(truncated) 53.7 KiB [built] [code generated]
+    ./node_modules/webpack-dev-server/client/utils/log.js 545 bytes [built] [code generated]
+    ./node_modules/webpack-dev-server/client/clients/WebSocketClient.js 2.19 KiB [built] [code generated]
+    ./node_modules/webpack-dev-server/client/modules/logger/index.js 28.4 KiB [built] [code generated]
+  modules by path ./node_modules/webpack/hot/*.js 5.56 KiB
+    ./node_modules/webpack/hot/dev-server.js 2.33 KiB [built] [code generated]
+    ./node_modules/webpack/hot/log.js 1.73 KiB [built] [code generated]
+    ./node_modules/webpack/hot/emitter.js 75 bytes [built] [code generated]
+    ./node_modules/webpack/hot/log-apply-result.js 1.43 KiB [built] [code generated]
+  ./node_modules/events/events.js 14.5 KiB [built] [code generated]
+  ./node_modules/ansi-html-community/index.js 4.16 KiB [built] [code generated]
+
+WARNING in configuration
+The 'mode' option has not been set, webpack will fallback to 'production' for this value.
+Set 'mode' option to 'development' or 'production' to enable defaults for each environment.
+You can also set it to 'none' to disable any default behavior. Learn more: https://webpack.js.org/configuration/mode/
+
+ERROR in main
+Module not found: Error: Can't resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+  using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: .)
+    Field 'browser' doesn't contain a valid alias configuration
+    using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: ./src)
+      no extension
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+      .js
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.js doesn't exist
+      .json
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.json doesn't exist
+      .wasm
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.wasm doesn't exist
+      as directory
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+
+webpack 5.105.0 compiled with 1 error and 1 warning in 2126 ms

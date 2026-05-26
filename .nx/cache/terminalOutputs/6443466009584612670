@@ -1,0 +1,8 @@
+
+[7m[1m[31m NX [39m[22m[27m  [31mInvalid configuration object. Webpack has been initialized using a configuration object that does not match the API schema.[39m
+
+ - configuration should be an object:
+   object { amd?, bail?, cache?, context?, dependencies?, devServer?, devtool?, dotenv?, entry?, experiments?, extends?, externals?, externalsPresets?, externalsType?, ignoreWarnings?, infrastructureLogging?, loader?, mode?, module?, name?, node?, optimization?, output?, parallelism?, performance?, plugins?, profile?, recordsInputPath?, recordsOutputPath?, recordsPath?, resolve?, resolveLoader?, snapshot?, stats?, target?, watch?, watchOptions? }
+   -> Options object as provided by the user.
+Pass --verbose to see the stacktrace.
+

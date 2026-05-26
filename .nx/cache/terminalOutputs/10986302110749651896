@@ -1,0 +1,15 @@
+
+[7m[1m[31m NX [39m[22m[27m  [31mfederatedConfig is not a function[39m
+
+TypeError: federatedConfig is not a function
+    at module.exports (D:\micro-frontend-test\hello-mfe\mfe-demo\projects\billing\webpack.config.js:15:10)
+    at getWebpackConfigs (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\@nx\webpack\src\executors\webpack\webpack.impl.js:28:22)
+    at webpackExecutor (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\@nx\webpack\src\executors\webpack\webpack.impl.js:85:27)
+    at webpackExecutor.next (<anonymous>)
+    at getLastValueFromAsyncIterableIterator (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\nx\src\utils\async-iterator.js:15:34)
+    at iteratorToProcessStatusCode (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\nx\src\command-line\run\run.js:39:90)
+    at D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\nx\src\command-line\run\run.js:176:16
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async handleErrors (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\nx\src\utils\handle-errors.js:8:24)
+    at async process.<anonymous> (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\nx\bin\run-executor.js:59:28)
+

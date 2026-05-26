@@ -1,0 +1,21 @@
+
+[7m[1m[31m NX [39m[22m[27m  [31mInvalid configuration object. Webpack has been initialized using a configuration object that does not match the API schema.[39m
+
+ - configuration should be an object:
+   object { amd?, bail?, cache?, context?, dependencies?, devServer?, devtool?, dotenv?, entry?, experiments?, extends?, externals?, externalsPresets?, externalsType?, ignoreWarnings?, infrastructureLogging?, loader?, mode?, module?, name?, node?, optimization?, output?, parallelism?, performance?, plugins?, profile?, recordsInputPath?, recordsOutputPath?, recordsPath?, resolve?, resolveLoader?, snapshot?, stats?, target?, watch?, watchOptions? }
+   -> Options object as provided by the user.
+ValidationError: Invalid configuration object. Webpack has been initialized using a configuration object that does not match the API schema.
+ - configuration should be an object:
+   object { amd?, bail?, cache?, context?, dependencies?, devServer?, devtool?, dotenv?, entry?, experiments?, extends?, externals?, externalsPresets?, externalsType?, ignoreWarnings?, infrastructureLogging?, loader?, mode?, module?, name?, node?, optimization?, output?, parallelism?, performance?, plugins?, profile?, recordsInputPath?, recordsOutputPath?, recordsPath?, resolve?, resolveLoader?, snapshot?, stats?, target?, watch?, watchOptions? }
+   -> Options object as provided by the user.
+    at validate (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\schema-utils\dist\validate.js:213:11)
+    at validateSchema (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\webpack\lib\validateSchema.js:78:2)
+    at create (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\webpack\lib\webpack.js:160:23)
+    at webpack (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\webpack\lib\webpack.js:213:31)
+    at f (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\webpack\lib\index.js:99:21)
+    at Observable._subscribe (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\@nx\webpack\src\utils\run-webpack.js:7:33)
+    at Observable._trySubscribe (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\rxjs\dist\cjs\internal\Observable.js:41:25)
+    at D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\rxjs\dist\cjs\internal\Observable.js:35:31
+    at Object.errorContext (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\rxjs\dist\cjs\internal\util\errorContext.js:22:9)
+    at Observable.subscribe (D:\micro-frontend-test\hello-mfe\mfe-demo\node_modules\rxjs\dist\cjs\internal\Observable.js:26:24)
+

@@ -1,0 +1,21 @@
+{
+  "run": {
+    "command": "nx serve billing --port 4204",
+    "startTime": "2026-04-28T06:59:10.753Z",
+    "endTime": "2026-04-28T06:59:12.534Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "billing:serve:development",
+      "target": "serve",
+      "projectName": "billing",
+      "hash": "17160626993968311328",
+      "startTime": "2026-04-28T06:59:10.787Z",
+      "endTime": "2026-04-28T06:59:12.533Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    }
+  ]
+}

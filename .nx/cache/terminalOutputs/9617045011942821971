@@ -1,0 +1,43 @@
+assets by status 2.37 KiB [cached] 3 assets
+runtime modules 6.48 KiB 10 modules
+built modules 1.21 KiB [built]
+  container entry 42 bytes [built] [code generated]
+  ./projects/billing/src/app/app.tsx 1.17 KiB [built] [code generated] [1 error]
+
+WARNING in configuration
+The 'mode' option has not been set, webpack will fallback to 'production' for this value.
+Set 'mode' option to 'development' or 'production' to enable defaults for each environment.
+You can also set it to 'none' to disable any default behavior. Learn more: https://webpack.js.org/configuration/mode/
+
+ERROR in ./projects/billing/src/app/app.tsx 9:4
+Module parse failed: Unexpected token (9:4)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+| export function App() {
+|   return (
+>     <div>
+|       <NxWelcome title="billing" />
+| 
+ @ container entry ./Component[0]
+
+ERROR in main
+Module not found: Error: Can't resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+resolve './src' in 'D:\micro-frontend-test\hello-mfe\mfe-demo'
+  using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: .)
+    Field 'browser' doesn't contain a valid alias configuration
+    using description file: D:\micro-frontend-test\hello-mfe\mfe-demo\package.json (relative path: ./src)
+      no extension
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+      .js
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.js doesn't exist
+      .json
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.json doesn't exist
+      .wasm
+        Field 'browser' doesn't contain a valid alias configuration
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src.wasm doesn't exist
+      as directory
+        D:\micro-frontend-test\hello-mfe\mfe-demo\src doesn't exist
+
+webpack 5.105.0 compiled with 2 errors and 1 warning in 270 ms
